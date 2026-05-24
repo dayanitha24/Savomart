@@ -2,7 +2,10 @@
   "name": "savomart-loyalty",
   "version": "0.1.0",
   "private": true,
+<<<<<<< HEAD
   "type": "module",
+=======
+>>>>>>> f36e0774dca8c6c956a2ab447ff2c0d44f80fff8
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
